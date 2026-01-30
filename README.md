@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Table-Management
 Simple table-management service that allows order creation and submitting based on user sessions 
 
@@ -14,7 +13,7 @@ Simple table-management service that allows order creation and submitting based 
 - User authentication (admin/librarian)
 - Manage order and waiters
 - Register and manage waiters
-- Track order and order submittions 
+- Track order and order submissions
   
 ## Installation
 - Clone the repository: git clone https://github.com/allmeid15/Table-Management.git
@@ -28,13 +27,6 @@ Simple table-management service that allows order creation and submitting based 
 - Create a new database
 - Go to the **Import** tab and upload table_management.sql
 - Ensure the `Config.php` matches your DB credentials.
-=======
-# Library
-
-<h2>Project is based on mvc pattern</h2>
-
- twig documentation https://twig.symfony.com/ 
 
 
-<img src="mvc.png"/>
->>>>>>> 71f7ce1 (Initial commit)
+
